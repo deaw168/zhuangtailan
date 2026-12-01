@@ -1,0 +1,22 @@
+上传到：https://github.com/deawgit1/zhuangtailan  （public 空仓库）
+
+==========================================================
+方案 A（最小、最快）：只上传 dist
+==========================================================
+1. 打开仓库 → Add file → Upload files
+2. 把本包里的  dist  文件夹 整个拖进去
+   GitHub 会保留结构 → 最终路径 dist/校园APP浮窗/index.js
+3. Commit changes
+4. 验证（浏览器能打开看到 JS 文本即成功）：
+   https://testingcf.jsdelivr.net/gh/deawgit1/zhuangtailan@main/dist/%E6%A0%A1%E5%9B%ADAPP%E6%B5%AE%E7%AA%97/index.js
+
+==========================================================
+方案 B（完整工程，便于以后改）：本文件夹全部上传
+==========================================================
+把  src / dist / package.json / vite.config.ts / tsconfig.json / README.md 等
+一起拖进上传框，Commit。
+
+注意：
+- 不含 node_modules（已排除）
+- 若拖拽后中文目录结构错乱，用 Add file → Create new file，
+  文件名直接填：dist/校园APP浮窗/index.js
